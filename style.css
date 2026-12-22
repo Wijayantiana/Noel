@@ -14,8 +14,9 @@ width: 100vw;
     position: relative;
     background: radial-gradient(
         circle,
-        #142b49,
-        #061225
+         #123c2b, 
+         #03120d
+        
     );
     overflow: hidden;
 }
