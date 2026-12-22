@@ -4,16 +4,20 @@
 
 body {
 margin: 0;
-background: #031b13;
-overflow: hidden;
+    background: #061225;
+    overflow: hidden;
 }
 
 .scene {
 width: 100vw;
-height: 100vh;
-position: relative;
-background: radial-gradient(circle, #123c2b, #03120d);
-overflow: hidden;
+    height: 100vh;
+    position: relative;
+    background: radial-gradient(
+        circle,
+        #142b49,
+        #061225
+    );
+    overflow: hidden;
 }
 
 .mistletoe {
